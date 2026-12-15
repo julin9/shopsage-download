@@ -1,10 +1,18 @@
 {
-  "version": "4.9.37",
+  "version": "4.9.38",
   "min_version": "4.2.0",
   "url": "https://julin9.github.io/shopsage-download/",
   "notice": "本次更新：修复已知 Bug，提升运行稳定性。",
   "notes": "修复已知 Bug，建议更新后继续使用。",
   "changelog": [
+    {
+      "version": "4.9.38",
+      "date": "2026-12-15",
+      "items": [
+        "修正：插件名称显示异常（此前误带内部构建标记），现恢复为「ShopSage自动插件」",
+        "包含 4.9.37 / 4.9.36 及此前版本的全部修复"
+      ]
+    },
     {
       "version": "4.9.37",
       "date": "2026-12-15",
