@@ -116,8 +116,11 @@
 
 <script>
   // ⬇️ 部署前确认这两行是你项目的真实值（anon/publishable 为公钥，可安全置于前端）
-  var SUPABASE_URL = 'https://whbtqssluvcvhonxcwnt.supabase.co';
-  var SUPABASE_ANON = 'sb_publishable_eQqsWugbYzmkO-YsokY_Ow__-9fxPAv';
+  // 2026-12-26：后端已从 Supabase 迁到自建（www.shopsage.cc/api/sb），
+  // 这里必须跟着改，否则「找回密码」点进去的页面还在打被 402 封掉的旧项目。
+  // ANON 只是 role=anon 的公开令牌，与原先的 publishable key 同级，不含任何写权限。
+  var SUPABASE_URL = 'https://www.shopsage.cc/api/sb';
+  var SUPABASE_ANON = 'eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJyb2xlIjogImFub24iLCAiaXNzIjogInNob3BzYWdlLXNlbGZob3N0IiwgImV4cCI6IDIxMTM2MjgyNzJ9.7H12QxYbO2MTKLEO0FGj20jlIiw2L67sx1oFiekd0qc';
 
   var sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON, {
     auth: { persistSession: true, autoRefreshToken: false, detectSessionInUrl: true }
